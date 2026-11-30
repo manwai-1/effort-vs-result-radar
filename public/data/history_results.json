@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T11:17:00+00:00",
+  "updated_at": "2026-11-30T21:30:34+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -208,6 +208,22 @@
       "t_plus_3_return_pct": null,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "MSTR",
+      "market": "US",
+      "signal_price": 79.55,
+      "currency": "USD",
+      "rvol": 2.342888,
+      "displacement": 0.235385,
+      "anomaly_score": 9.953429,
+      "bargaining_power": "buyer_absorption",
+      "bargaining_power_label_en": "Buyer Absorption",
+      "bargaining_power_label_zh": "買方暗中承接",
+      "t_plus_3_return_pct": null,
+      "t_plus_5_return_pct": null,
+      "t_plus_10_return_pct": null
     }
   ],
   "summary_by_tag": [
@@ -215,7 +231,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "sample_count": 3,
+      "sample_count": 4,
       "t_plus_3": {
         "sample_count": 0,
         "average_return_pct": null,
