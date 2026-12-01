@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:30:34+00:00",
+  "updated_at": "2026-12-01T04:00:23+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -215,12 +215,28 @@
       "market": "US",
       "signal_price": 79.55,
       "currency": "USD",
-      "rvol": 2.342888,
+      "rvol": 2.372435,
       "displacement": 0.235385,
-      "anomaly_score": 9.953429,
+      "anomaly_score": 10.078956,
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
+      "t_plus_3_return_pct": null,
+      "t_plus_5_return_pct": null,
+      "t_plus_10_return_pct": null
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "1044.HK",
+      "market": "HK",
+      "signal_price": 21.18,
+      "currency": "HKD",
+      "rvol": 2.068488,
+      "displacement": 0.035754,
+      "anomaly_score": 20.68488,
+      "bargaining_power": "stalemate_compression",
+      "bargaining_power_label_en": "Stalemate / Compression",
+      "bargaining_power_label_zh": "多空角力壓縮",
       "t_plus_3_return_pct": null,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
@@ -285,7 +301,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "sample_count": 8,
+      "sample_count": 9,
       "t_plus_3": {
         "sample_count": 0,
         "average_return_pct": null,
