@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:19:24+00:00",
+  "generated_at": "2026-12-03T00:04:20+00:00",
   "universe": {
     "us_count": 101,
     "hk_count": 95
@@ -1212,9 +1212,9 @@
     {
       "ticker": "SNDK",
       "market": "US",
-      "rvol": 0.974031,
-      "displacement": 0.306625,
-      "anomaly_score": 3.17662,
+      "rvol": 1.116937,
+      "displacement": 0.34818,
+      "anomaly_score": 3.20793,
       "is_anomaly": false,
       "trend_20d": "down",
       "bargaining_power": null,
