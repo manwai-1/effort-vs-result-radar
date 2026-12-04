@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:42:42+00:00",
+  "updated_at": "2026-12-04T13:46:19+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -279,9 +279,9 @@
       "market": "HK",
       "signal_price": 17.57,
       "currency": "HKD",
-      "rvol": 2.287426,
+      "rvol": 2.34718,
       "displacement": 0.294569,
-      "anomaly_score": 7.765332,
+      "anomaly_score": 7.968184,
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
