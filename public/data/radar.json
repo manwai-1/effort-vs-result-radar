@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T02:30:21+00:00",
+  "generated_at": "2026-12-05T02:56:48+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -241,6 +241,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 317.18,
+      "currency": "USD"
+    },
+    {
+      "ticker": "AXON",
+      "market": "US",
+      "rvol": 0.567108,
+      "displacement": 0.292334,
+      "anomaly_score": 1.939932,
+      "is_anomaly": false,
+      "trend_20d": "down",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 367.14,
       "currency": "USD"
     },
     {
