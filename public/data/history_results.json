@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:09:40+00:00",
+  "updated_at": "2026-12-08T12:19:48+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -238,7 +238,7 @@
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
       "t_plus_3_return_pct": 0.0,
-      "t_plus_5_return_pct": null,
+      "t_plus_5_return_pct": 0.094,
       "t_plus_10_return_pct": null
     },
     {
@@ -254,7 +254,7 @@
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
       "t_plus_3_return_pct": -7.177,
-      "t_plus_5_return_pct": null,
+      "t_plus_5_return_pct": -2.7751,
       "t_plus_10_return_pct": null
     },
     {
@@ -270,7 +270,7 @@
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
       "t_plus_3_return_pct": -2.5656,
-      "t_plus_5_return_pct": null,
+      "t_plus_5_return_pct": -3.4402,
       "t_plus_10_return_pct": null
     },
     {
@@ -341,11 +341,11 @@
       "date": "2026-12-08",
       "ticker": "0291.HK",
       "market": "HK",
-      "signal_price": 22.56,
+      "signal_price": 22.54,
       "currency": "HKD",
-      "rvol": 2.55298,
-      "displacement": 0.297241,
-      "anomaly_score": 8.588923,
+      "rvol": 2.979837,
+      "displacement": 0.267519,
+      "anomaly_score": 11.138786,
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
@@ -368,9 +368,9 @@
         "hit_rate_label": null
       },
       "t_plus_5": {
-        "sample_count": 4,
-        "average_return_pct": -5.6984,
-        "hit_rate_pct": 25.0,
+        "sample_count": 5,
+        "average_return_pct": -5.1137,
+        "hit_rate_pct": 20.0,
         "hit_rate_applicable": true,
         "hit_rate_label": null
       },
@@ -395,9 +395,9 @@
         "hit_rate_label": null
       },
       "t_plus_5": {
-        "sample_count": 2,
-        "average_return_pct": -3.9532,
-        "hit_rate_pct": 50.0,
+        "sample_count": 3,
+        "average_return_pct": -3.7822,
+        "hit_rate_pct": 66.6667,
         "hit_rate_applicable": true,
         "hit_rate_label": null
       },
@@ -422,8 +422,8 @@
         "hit_rate_label": "不適用"
       },
       "t_plus_5": {
-        "sample_count": 8,
-        "average_return_pct": -0.5605,
+        "sample_count": 9,
+        "average_return_pct": -0.4878,
         "hit_rate_pct": null,
         "hit_rate_applicable": false,
         "hit_rate_label": "不適用"
