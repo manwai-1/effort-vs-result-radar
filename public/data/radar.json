@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T12:19:48+00:00",
+  "generated_at": "2026-12-08T12:57:22+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -535,6 +535,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 60.8,
+      "currency": "USD"
+    },
+    {
+      "ticker": "FTNT",
+      "market": "US",
+      "rvol": 1.424028,
+      "displacement": 1.132385,
+      "anomaly_score": 1.257548,
+      "is_anomaly": false,
+      "trend_20d": "up",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 168.39,
       "currency": "USD"
     },
     {
