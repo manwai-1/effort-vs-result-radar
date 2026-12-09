@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:54:55+00:00",
+  "updated_at": "2026-12-09T13:31:50+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -285,7 +285,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -2.9596,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -301,7 +301,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -6.7774,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -317,7 +317,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 4.6418,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -361,9 +361,9 @@
       "bargaining_power_label_zh": "買方暗中承接",
       "sample_count": 8,
       "t_plus_3": {
-        "sample_count": 5,
-        "average_return_pct": -3.7544,
-        "hit_rate_pct": 20.0,
+        "sample_count": 8,
+        "average_return_pct": -2.9834,
+        "hit_rate_pct": 25.0,
         "hit_rate_applicable": true,
         "hit_rate_label": null
       },
