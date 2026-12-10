@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T08:53:58+00:00",
+  "generated_at": "2026-12-10T09:47:38+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -353,6 +353,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 1081.25,
+      "currency": "USD"
+    },
+    {
+      "ticker": "CPRT",
+      "market": "US",
+      "rvol": 1.229639,
+      "displacement": 0.774474,
+      "anomaly_score": 1.587709,
+      "is_anomaly": false,
+      "trend_20d": "down",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 30.58,
       "currency": "USD"
     },
     {
