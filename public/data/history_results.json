@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:59:32+00:00",
+  "updated_at": "2026-12-16T21:51:24+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -400,6 +400,22 @@
       "t_plus_3_return_pct": -1.4469,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SHOP",
+      "market": "US",
+      "signal_price": 168.26,
+      "currency": "USD",
+      "rvol": 2.029052,
+      "displacement": 0.029547,
+      "anomaly_score": 20.29052,
+      "bargaining_power": "seller_distribution",
+      "bargaining_power_label_en": "Seller Distribution",
+      "bargaining_power_label_zh": "賣方暗中出貨",
+      "t_plus_3_return_pct": null,
+      "t_plus_5_return_pct": null,
+      "t_plus_10_return_pct": null
     }
   ],
   "summary_by_tag": [
@@ -434,7 +450,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "sample_count": 5,
+      "sample_count": 6,
       "t_plus_3": {
         "sample_count": 5,
         "average_return_pct": -1.4982,
