@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T23:40:19+00:00",
+  "generated_at": "2026-12-18T00:46:42+00:00",
   "universe": {
-    "us_count": 101,
+    "us_count": 100,
     "hk_count": 95
   },
   "points": [
@@ -227,20 +227,6 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 1396.2,
-      "currency": "USD"
-    },
-    {
-      "ticker": "AVGO",
-      "market": "US",
-      "rvol": 1.227089,
-      "displacement": 1.523802,
-      "anomaly_score": 0.805281,
-      "is_anomaly": false,
-      "trend_20d": "up",
-      "bargaining_power": null,
-      "bargaining_power_label_en": null,
-      "bargaining_power_label_zh": null,
-      "last_price": 389.05,
       "currency": "USD"
     },
     {
@@ -1184,15 +1170,15 @@
     {
       "ticker": "SBUX",
       "market": "US",
-      "rvol": 1.053649,
-      "displacement": 0.820006,
-      "anomaly_score": 1.284928,
+      "rvol": 1.355262,
+      "displacement": 0.857716,
+      "anomaly_score": 1.580082,
       "is_anomaly": false,
       "trend_20d": "down",
       "bargaining_power": null,
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
-      "last_price": 102.78,
+      "last_price": 100.61,
       "currency": "USD"
     },
     {
