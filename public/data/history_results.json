@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:05:37+00:00",
+  "updated_at": "2026-12-18T07:53:09+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -416,6 +416,22 @@
       "t_plus_3_return_pct": null,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "0762.HK",
+      "market": "HK",
+      "signal_price": 5.07,
+      "currency": "HKD",
+      "rvol": 2.206127,
+      "displacement": 0.090529,
+      "anomaly_score": 22.06127,
+      "bargaining_power": "buyer_absorption",
+      "bargaining_power_label_en": "Buyer Absorption",
+      "bargaining_power_label_zh": "買方暗中承接",
+      "t_plus_3_return_pct": null,
+      "t_plus_5_return_pct": null,
+      "t_plus_10_return_pct": null
     }
   ],
   "summary_by_tag": [
@@ -423,7 +439,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "sample_count": 10,
+      "sample_count": 11,
       "t_plus_3": {
         "sample_count": 10,
         "average_return_pct": -2.4234,
