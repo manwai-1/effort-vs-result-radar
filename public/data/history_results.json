@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:59:01+00:00",
+  "updated_at": "2026-12-21T21:45:28+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -413,7 +413,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 3.2034,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -948,9 +948,9 @@
       "bargaining_power_label_zh": "賣方暗中出貨",
       "sample_count": 13,
       "t_plus_3": {
-        "sample_count": 5,
-        "average_return_pct": -1.4982,
-        "hit_rate_pct": 60.0,
+        "sample_count": 6,
+        "average_return_pct": -0.7146,
+        "hit_rate_pct": 50.0,
         "hit_rate_applicable": true,
         "hit_rate_label": null
       },
