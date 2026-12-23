@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T00:32:28+00:00",
+  "generated_at": "2026-12-23T00:35:26+00:00",
   "universe": {
-    "us_count": 101,
+    "us_count": 100,
     "hk_count": 95
   },
   "points": [
@@ -31,20 +31,6 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 184.61,
-      "currency": "USD"
-    },
-    {
-      "ticker": "ADBE",
-      "market": "US",
-      "rvol": 0.636837,
-      "displacement": 0.403501,
-      "anomaly_score": 1.578279,
-      "is_anomaly": false,
-      "trend_20d": "down",
-      "bargaining_power": null,
-      "bargaining_power_label_en": null,
-      "bargaining_power_label_zh": null,
-      "last_price": 205.89,
       "currency": "USD"
     },
     {
