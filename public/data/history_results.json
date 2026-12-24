@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:33:52+00:00",
+  "updated_at": "2026-12-24T07:48:51+00:00",
   "records": [
     {
       "date": "2026-11-30",
@@ -414,7 +414,7 @@
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
       "t_plus_3_return_pct": 3.2034,
-      "t_plus_5_return_pct": null,
+      "t_plus_5_return_pct": 6.0739,
       "t_plus_10_return_pct": null
     },
     {
@@ -493,7 +493,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -0.4176,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -509,7 +509,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -3.1244,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -525,7 +525,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 1.1774,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -541,7 +541,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 0.2147,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -557,7 +557,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -0.3491,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -573,7 +573,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 2.1992,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -589,7 +589,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -0.224,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -605,7 +605,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 2.9196,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -621,7 +621,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 4.7044,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -637,7 +637,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 0.2806,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -653,7 +653,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 1.7814,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -669,7 +669,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 0.5987,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -685,7 +685,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -0.1917,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -701,7 +701,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 3.4555,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -717,7 +717,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 1.9276,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -733,7 +733,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 0.4464,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -749,7 +749,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 2.135,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -765,7 +765,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 3.6273,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -781,7 +781,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 0.2535,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -797,7 +797,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 0.2257,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -813,7 +813,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 4.7184,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -829,7 +829,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 1.8231,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -845,7 +845,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 2.8064,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -861,7 +861,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 2.577,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -877,7 +877,7 @@
       "bargaining_power": "seller_distribution",
       "bargaining_power_label_en": "Seller Distribution",
       "bargaining_power_label_zh": "賣方暗中出貨",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": 0.5909,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -893,7 +893,7 @@
       "bargaining_power": "stalemate_compression",
       "bargaining_power_label_en": "Stalemate / Compression",
       "bargaining_power_label_zh": "多空角力壓縮",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -0.5048,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -909,7 +909,7 @@
       "bargaining_power": "buyer_absorption",
       "bargaining_power_label_en": "Buyer Absorption",
       "bargaining_power_label_zh": "買方暗中承接",
-      "t_plus_3_return_pct": null,
+      "t_plus_3_return_pct": -0.7561,
       "t_plus_5_return_pct": null,
       "t_plus_10_return_pct": null
     },
@@ -937,9 +937,9 @@
       "bargaining_power_label_zh": "買方暗中承接",
       "sample_count": 26,
       "t_plus_3": {
-        "sample_count": 14,
-        "average_return_pct": -1.5412,
-        "hit_rate_pct": 35.7143,
+        "sample_count": 25,
+        "average_return_pct": -0.4939,
+        "hit_rate_pct": 52.0,
         "hit_rate_applicable": true,
         "hit_rate_label": null
       },
@@ -964,16 +964,16 @@
       "bargaining_power_label_zh": "賣方暗中出貨",
       "sample_count": 13,
       "t_plus_3": {
-        "sample_count": 6,
-        "average_return_pct": -0.7146,
-        "hit_rate_pct": 50.0,
+        "sample_count": 13,
+        "average_return_pct": 0.8783,
+        "hit_rate_pct": 30.7692,
         "hit_rate_applicable": true,
         "hit_rate_label": null
       },
       "t_plus_5": {
-        "sample_count": 5,
-        "average_return_pct": -0.4495,
-        "hit_rate_pct": 40.0,
+        "sample_count": 6,
+        "average_return_pct": 0.6378,
+        "hit_rate_pct": 33.3333,
         "hit_rate_applicable": true,
         "hit_rate_label": null
       },
@@ -991,8 +991,8 @@
       "bargaining_power_label_zh": "多空角力壓縮",
       "sample_count": 19,
       "t_plus_3": {
-        "sample_count": 10,
-        "average_return_pct": -0.7147,
+        "sample_count": 19,
+        "average_return_pct": 0.0428,
         "hit_rate_pct": null,
         "hit_rate_applicable": false,
         "hit_rate_label": "不適用"
