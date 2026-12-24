@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T23:53:00+00:00",
+  "generated_at": "2026-12-24T00:28:20+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -101,6 +101,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 125.46,
+      "currency": "USD"
+    },
+    {
+      "ticker": "ALAB",
+      "market": "US",
+      "rvol": 0.505364,
+      "displacement": 0.589389,
+      "anomaly_score": 0.857437,
+      "is_anomaly": false,
+      "trend_20d": "up",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 211.97,
       "currency": "USD"
     },
     {
