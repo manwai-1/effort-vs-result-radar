@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T15:50:02+00:00",
+  "generated_at": "2026-12-25T19:23:18+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -129,6 +129,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 172.0,
+      "currency": "USD"
+    },
+    {
+      "ticker": "AMAT",
+      "market": "US",
+      "rvol": 0.322604,
+      "displacement": 0.220508,
+      "anomaly_score": 1.463004,
+      "is_anomaly": false,
+      "trend_20d": "down",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 297.52,
       "currency": "USD"
     },
     {
