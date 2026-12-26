@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T00:10:38+00:00",
+  "generated_at": "2026-12-26T01:19:39+00:00",
   "universe": {
-    "us_count": 101,
+    "us_count": 100,
     "hk_count": 95
   },
   "points": [
@@ -59,20 +59,6 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 359.32,
-      "currency": "USD"
-    },
-    {
-      "ticker": "ADP",
-      "market": "US",
-      "rvol": 0.343432,
-      "displacement": 0.751858,
-      "anomaly_score": 0.456778,
-      "is_anomaly": false,
-      "trend_20d": "sideways",
-      "bargaining_power": null,
-      "bargaining_power_label_en": null,
-      "bargaining_power_label_zh": null,
-      "last_price": 317.59,
       "currency": "USD"
     },
     {
