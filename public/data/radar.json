@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T08:45:04+00:00",
+  "generated_at": "2026-12-28T09:30:30+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -255,6 +255,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 440.53,
+      "currency": "USD"
+    },
+    {
+      "ticker": "BKNG",
+      "market": "US",
+      "rvol": 0.314733,
+      "displacement": 0.350494,
+      "anomaly_score": 0.89797,
+      "is_anomaly": false,
+      "trend_20d": "up",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 153.0,
       "currency": "USD"
     },
     {
