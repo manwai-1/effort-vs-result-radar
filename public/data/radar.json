@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T01:06:35+00:00",
+  "generated_at": "2026-12-31T01:12:24+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -115,6 +115,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 197.75,
+      "currency": "USD"
+    },
+    {
+      "ticker": "ALNY",
+      "market": "US",
+      "rvol": 0.408148,
+      "displacement": 0.284646,
+      "anomaly_score": 1.433879,
+      "is_anomaly": false,
+      "trend_20d": "up",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 172.14,
       "currency": "USD"
     },
     {
