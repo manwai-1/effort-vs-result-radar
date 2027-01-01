@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T09:29:07+00:00",
+  "generated_at": "2027-01-01T16:48:15+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -465,6 +465,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 200.73,
+      "currency": "USD"
+    },
+    {
+      "ticker": "DXCM",
+      "market": "US",
+      "rvol": 0.259779,
+      "displacement": 0.045415,
+      "anomaly_score": 2.59779,
+      "is_anomaly": false,
+      "trend_20d": "down",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 81.9,
       "currency": "USD"
     },
     {
