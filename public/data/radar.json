@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T01:26:42+00:00",
+  "generated_at": "2027-01-01T01:56:38+00:00",
   "universe": {
-    "us_count": 100,
+    "us_count": 101,
     "hk_count": 95
   },
   "points": [
@@ -367,6 +367,20 @@
       "bargaining_power_label_en": null,
       "bargaining_power_label_zh": null,
       "last_price": 33.66,
+      "currency": "USD"
+    },
+    {
+      "ticker": "CRWD",
+      "market": "US",
+      "rvol": 1.038761,
+      "displacement": 0.706132,
+      "anomaly_score": 1.471058,
+      "is_anomaly": false,
+      "trend_20d": "up",
+      "bargaining_power": null,
+      "bargaining_power_label_en": null,
+      "bargaining_power_label_zh": null,
+      "last_price": 272.1,
       "currency": "USD"
     },
     {
